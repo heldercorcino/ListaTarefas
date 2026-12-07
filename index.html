@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho (Header) -->
+  <header>
+    <h1>Lista de Tarefas</h1>
+    <input type="text" id="campo-tarefa" placeholder="Digite uma tarefa">
+    <button id="btn-adicionar">Adicionar</button>
+  </header>
+
+  <!-- Seção de Filtros (Section) -->
+  <section>
+    <button onclick="filtrar('todas')">Todas</button>
+    <button onclick="filtrar('pendentes')">Pendentes</button>
+    <button onclick="filtrar('concluidas')">Concluídas</button>
+  </section>
+
+  <!-- Conteúdo Principal e Lista (Main + UL) -->
+  <main>
+    <ul id="lista"></ul>
+  </main>
+
+  <!-- Rodapé (Footer) -->
+  <footer>
+    <p id="contador">0 pendentes</p>
+    <button onclick="limparConcluidas()">Limpar Concluídas</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

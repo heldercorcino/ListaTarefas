@@ -1,0 +1,57 @@
+/* Reset global com Box Model (conforme slide de CSS Box Model) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+/* Espaçamento das seções */
+header, section, main, footer {
+  margin-bottom: 15px;
+}
+
+/* Campo de entrada e destaque no foco (:focus) */
+input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+input[type="text"]:focus {
+  border-color: blue;
+}
+
+/* Estilo de botões e efeito ao passar o mouse (:hover) */
+button {
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Lista e alinhamento dos itens */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Estado de tarefa concluída (texto riscado) */
+.concluida span {
+  text-decoration: line-through;
+  color: gray;
+}
